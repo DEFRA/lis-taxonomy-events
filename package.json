@@ -11,7 +11,7 @@
     "node": ">=24"
   },
   "devDependencies": {
-    "@defra/lis-infra-eslint-config": "^0.19.8",
+    "@defra/lis-infra-eslint-config": "^0.21.0",
     "eslint": "^10.16.0"
   },
   "scripts": {
